@@ -6,3 +6,4 @@ out/
 *.nsp
 *.xci
 *.nup
+__pycache__/

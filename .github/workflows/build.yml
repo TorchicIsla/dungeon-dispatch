@@ -55,6 +55,8 @@ jobs:
           key: ondevice-${{ hashFiles('upstream.env', 'scripts/build.sh') }}
       - name: Build
         run: scripts/build.sh
+      - name: Check the APK
+        run: python scripts/check-apk.py out/*.apk
       - name: Source archive
         run: scripts/source-archive.sh
       - uses: actions/upload-artifact@v4
