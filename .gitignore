@@ -1,0 +1,8 @@
+work/
+out/
+*.keystore
+*.jks
+*.keys
+*.nsp
+*.xci
+*.nup

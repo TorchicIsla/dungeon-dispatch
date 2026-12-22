@@ -1,0 +1,13 @@
+Dungeon Dispatch
+Copyright (C) 2026 TorchicIsla
+
+Licensed under the GNU General Public License, version 3 or (at your option)
+any later version. See LICENSE.
+
+Dungeon Dispatch is a modified build of Peanuts Native
+(https://github.com/igawa6/peanuts-native), Copyright (C) 2026 igawa6,
+davdxpx and Peanuts Native contributors, GPL-3.0-or-later. Peanuts Native is
+itself built on Banana Native by moceure and nxnative by seedds (MIT). The game
+profile this app uses was contributed by shamonj03. Their full notices are in
+the runtime source that scripts/prepare.sh fetches, and in the source archive
+published with each APK.

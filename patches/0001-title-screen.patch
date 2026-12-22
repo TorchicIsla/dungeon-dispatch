@@ -1,0 +1,18 @@
+--- a/android/app/src/main/AndroidManifest.xml
++++ b/android/app/src/main/AndroidManifest.xml
+@@ -78,7 +78,14 @@
+             android:theme="@style/Theme.Banana"
+             android:launchMode="singleTask"
+             android:exported="true"
+-            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden">
++            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden" />
++        <!-- Dungeon Dispatch: the app's icon opens its own title screen. A task of its own, so the game's end (GameActivity.backToFrontend) comes back to it -->
++        <activity
++            android:name=".DispatchHome"
++            android:theme="@android:style/Theme.Material.NoActionBar"
++            android:launchMode="singleTask"
++            android:taskAffinity="${applicationId}.dispatch"
++            android:exported="true">
+             <intent-filter>
+                 <action android:name="android.intent.action.MAIN" />
+                 <category android:name="android.intent.category.LAUNCHER" />
